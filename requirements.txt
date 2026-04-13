@@ -1,0 +1,11 @@
+SpeechRecognition
+spacy==3.7.5
+en-core-web-sm
+transformers
+PyAutoGUI
+selenium
+psutil
+fastapi
+nltk
+requests
+pyttsx3
